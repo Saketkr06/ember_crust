@@ -6,15 +6,14 @@ Two PWAs (Progressive Web Apps) sharing one live order store:
 
 ## 1. Deploy (GitHub Pages)
 ```bash
-cd site
 git init && git add . && git commit -m "Crust & Ember apps"
 git branch -M main
-git remote add origin https://github.com/Saketkr06/crust-ember.git
+git remote add origin https://github.com/Saketkr06/ember_crust.git
 git push -u origin main
 ```
 Settings → Pages → main / root. Links:
-- https://saketkr06.github.io/crust-ember/customer.html
-- https://saketkr06.github.io/crust-ember/restaurant.html
+- https://saketkr06.github.io/ember_crust/customer.html
+- https://saketkr06.github.io/ember_crust/restaurant.html
 
 ## 2. Install as apps on phones
 Open each link in Chrome (Android) → ⋮ menu → **Add to Home screen / Install app**.
