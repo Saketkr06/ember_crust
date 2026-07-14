@@ -11,15 +11,12 @@
    3. Project settings → Your apps → Web app → copy the config object
    4. Paste it below, redeploy. Done.
    ──────────────────────────────────────────────────────────────── */
-window.CE_FIREBASE = null;
-
-/* Example:
 window.CE_FIREBASE = {
-  apiKey: "AIzaSy...",
-  authDomain: "crust-ember.firebaseapp.com",
-  projectId: "crust-ember",
-  storageBucket: "crust-ember.appspot.com",
-  messagingSenderId: "1234567890",
-  appId: "1:1234567890:web:abcdef"
+  apiKey: "AIzaSyCPUKpHevw08V-wr_3P-kbggbaDtpxdTbM",
+  authDomain: "crust-7e567.firebaseapp.com",
+  projectId: "crust-7e567",
+  storageBucket: "crust-7e567.firebasestorage.app",
+  messagingSenderId: "765094047928",
+  appId: "1:765094047928:web:f195e765af65a11656044d",
+  measurementId: "G-93KXMML9J1"
 };
-*/
